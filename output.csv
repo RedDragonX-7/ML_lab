@@ -1,0 +1,9 @@
+TransactionID,Date,CustomerName,Product,Quantity,Price,StoreLocation
+1001,2026-01-05,Alice Smith,Laptop,1.0,1200,New York
+1002,2026-01-06,Bob Jones,Smartphone,2.0,800,Los Angeles
+1003,2026-01-06,ALICE SMITH,Laptop,1.0,1200,New York
+1004,2026-01-07,Charlie Brown, Headphones,3.0,150,Chicago
+1005,2026-01-08,Diana Prince,Smartwatch,,250,Austin
+1006,2026-01-09,Evan Wright,Laptop,2.0,1200,Miami
+1007,2026-01-10,Fiona Gallagher,Smartphone,1.0,800,
+1001,2026-01-05,Alice Smith,Laptop,1.0,1200,New York
